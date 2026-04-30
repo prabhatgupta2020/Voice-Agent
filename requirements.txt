@@ -1,0 +1,9 @@
+gradio
+ollama
+whisper
+pyttsx3
+SpeechRecognition
+faiss-cpu
+sentence-transformers
+numpy
+torch

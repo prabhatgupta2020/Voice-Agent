@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.wav
+input.wav
+response_audio.wav
+.DS_Store
+.env
